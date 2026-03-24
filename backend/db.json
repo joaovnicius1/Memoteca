@@ -2,7 +2,7 @@
   "pensamentos": [
     {
       "id": "2a56",
-      "conteudo": "Vc faz TI? Conserta meu celular!",
+      "conteudo": "Vc faz TI? Conserta meu celular",
       "autoria": "Grupo da família"
     },
     {
@@ -64,6 +64,57 @@
       "id": "4d2e",
       "conteudo": "Se eu for aí e achar, eu esfrego na sua cara!",
       "autoria": "Mãe"
+    },
+    {
+      "id": "44c6",
+      "conteudo": "   Na minha máquina funciona",
+      "autoria": "João"
+    },
+    {
+      "id": "8223",
+      "conteudo": "          n",
+      "autoria": "n"
+    },
+    {
+      "id": "1e15",
+      "conteudo": "          mmm",
+      "autoria": "m"
+    },
+    {
+      "id": "09c3",
+      "conteudo": "          mmm",
+      "autoria": "m"
+    },
+    {
+      "id": "c11d",
+      "conteudo": "          mmm",
+      "autoria": "m"
+    },
+    {
+      "id": "6252",
+      "conteudo": "          mmm",
+      "autoria": "m"
+    },
+    {
+      "id": "8d3a",
+      "conteudo": "          mmm",
+      "autoria": "m"
+    },
+    {
+      "id": "575f",
+      "conteudo": "          mmm",
+      "autoria": "m"
+    },
+    {
+      "id": "a045",
+      "conteudo": "          mmm",
+      "autoria": "m"
+    },
+    {
+      "id": "54ce",
+      "conteudo": "          mmm",
+      "autoria": "m"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
