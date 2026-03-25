@@ -33,17 +33,36 @@ const ui = {
     pensamentoAutoria.textContent = pensamento.autoria;
     pensamentoAutoria.classList.add("pensamento-autoria");
 
-    const editarPensamento = document.createElement("button");
-    editarPensamento.onclick = () => {
+    const botaoEditar = document.createElement("button");
+    botaoEditar.classList.add("botao-editar")
+    botaoEditar.onclick = () => {
       ui.preencherFormulario(pensamento);
     };
     const img = document.createElement("img");
     img.src = "assets/imagens/icone-editar.png";
     img.alt = "Editar";
-    editarPensamento.appendChild(img);
+    botaoEditar.appendChild(img);
+
+    const botaoExcluir = document.createElement("button");
+    botaoExcluir.classList.add("botao-excluir")
+    botaoExcluir.onclick = async () =>{
+      try {
+        await api.excluirPensamento(pensamento.id)
+        ui.renderizarPensamentos()
+      } catch (error) {
+        alert("Erro ao excluir pensamento")
+      }
+    }
+
+    const iconeExcluir = document.createElement("img");
+    iconeExcluir.src = "assets/imagens/icone-excluir.png";
+    iconeExcluir.alt = "Excluir";
+    botaoExcluir.appendChild(iconeExcluir);
 
     const icone = document.createElement("div");
-    icone.appendChild(editarPensamento);
+    icone.classList.add("icones")
+    icone.appendChild(botaoEditar);
+    icone.appendChild(botaoExcluir);
 
     li.appendChild(iconeAspas);
     li.appendChild(pensamentoConteudo);
